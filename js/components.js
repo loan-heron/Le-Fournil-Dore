@@ -39,11 +39,7 @@
       <header class="site-header">
         <div class="container site-header__inner">
           <a class="brand" href="index.html" aria-label="${INFO.name} — accueil">
-            <svg class="brand__logo" viewBox="0 0 48 48" aria-hidden="true">
-              <circle cx="24" cy="24" r="22" fill="#c98a1b"/>
-              <path d="M24 9c-7 5-11 10-11 17 0 6 5 10 11 10s11-4 11-10c0-7-4-12-11-17z" fill="#fbf4e6"/>
-              <path d="M24 17v18M24 22l-5-4M24 28l-6-4M24 22l5-4M24 28l6-4" stroke="#8a4b1f" stroke-width="2" stroke-linecap="round" fill="none"/>
-            </svg>
+            <img class="brand__logo" src="images/logo-icone.png" alt="" width="58" height="47">
             <span>Le Fournil <em>Doré</em></span>
           </a>
           <button class="nav-toggle" aria-expanded="false" aria-controls="menu" aria-label="Ouvrir le menu">
@@ -99,6 +95,13 @@
       btn.setAttribute("aria-label", open ? "Fermer le menu" : "Ouvrir le menu");
     });
   }
+
+  // Icône de l'onglet du navigateur (même logo sur toutes les pages)
+  const favicon = document.createElement("link");
+  favicon.rel = "icon";
+  favicon.type = "image/png";
+  favicon.href = "images/logo-icone.png";
+  document.head.appendChild(favicon);
 
   const headerSlot = document.getElementById("site-header");
   const footerSlot = document.getElementById("site-footer");
