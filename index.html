@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Le Fournil Doré — Boulangerie artisanale</title>
+  <meta name="description" content="Le Fournil Doré, boulangerie artisanale : pains au levain, viennoiseries pur beurre et pâtisseries faites maison, chaque jour.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/accueil.css">
+</head>
+<body data-page="accueil">
+  <div id="site-header"></div>
+
+  <main id="contenu">
+    <!-- Bandeau principal -->
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <span class="eyebrow">Boulangerie artisanale</span>
+          <h1>Le goût du pain, comme avant.</h1>
+          <p>
+            Chaque nuit, nous pétrissons, façonnons et cuisons pains, viennoiseries et
+            pâtisseries, pour que votre matin sente bon le fournil.
+          </p>
+          <div class="hero__actions">
+            <a class="btn" href="produits.html">Découvrir nos produits</a>
+            <a class="btn btn--ghost" href="contact.html">Nous contacter</a>
+          </div>
+        </div>
+        <img class="hero__img" src="images/Pain%20au%20levain.jpg" alt="Pain au levain à la croûte dorée" width="560" height="420">
+      </div>
+    </section>
+
+    <!-- Les 3 rayons -->
+    <section class="section" aria-labelledby="titre-rayons">
+      <div class="container">
+        <header class="section__head">
+          <span class="eyebrow">Notre carte</span>
+          <h2 id="titre-rayons">Trois rayons, un même savoir-faire</h2>
+        </header>
+        <ul class="tiles">
+          <li>
+            <a class="tile" href="produits.html#pains">
+              <img src="images/Baguette.avif" alt="" width="400" height="300" loading="lazy">
+              <span class="tile__body">
+                <span class="tile__title">Pains</span>
+                <span class="tile__text">Baguette, tradition, levain, complet…</span>
+              </span>
+            </a>
+          </li>
+          <li>
+            <a class="tile" href="produits.html#viennoiseries">
+              <img src="images/Croissant.jpg" alt="" width="400" height="300" loading="lazy">
+              <span class="tile__body">
+                <span class="tile__title">Viennoiseries</span>
+                <span class="tile__text">Croissants pur beurre, chaussons, danoises…</span>
+              </span>
+            </a>
+          </li>
+          <li>
+            <a class="tile" href="produits.html#patisseries">
+              <img src="images/Fraisier.jpg" alt="" width="400" height="300" loading="lazy">
+              <span class="tile__body">
+                <span class="tile__title">Pâtisseries</span>
+                <span class="tile__text">Éclairs, Paris-Brest, fraisier, tartes…</span>
+              </span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Nos engagements -->
+    <section class="section section--alt" aria-labelledby="titre-engagements">
+      <div class="container">
+        <header class="section__head">
+          <span class="eyebrow">Nos engagements</span>
+          <h2 id="titre-engagements">Fait maison, chaque jour</h2>
+        </header>
+        <ul class="values">
+          <li>
+            <h3>Levain naturel</h3>
+            <p>Une longue fermentation pour un pain plus savoureux et plus digeste.</p>
+          </li>
+          <li>
+            <h3>Beurre et farines choisis</h3>
+            <p>Beurre de qualité, farines françaises sélectionnées auprès de meuniers partenaires.</p>
+          </li>
+          <li>
+            <h3>Cuit chaque matin</h3>
+            <p>Rien n'est préparé la veille : tout sort du four le jour même.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Infos pratiques -->
+    <section class="section" aria-labelledby="titre-infos">
+      <div class="container visit">
+        <div>
+          <span class="eyebrow">Passez nous voir</span>
+          <h2 id="titre-infos">Horaires &amp; adresse</h2>
+          <ul class="visit__hours">
+            <li><span>Mardi – Samedi</span><strong>6h30 – 19h30</strong></li>
+            <li><span>Dimanche</span><strong>7h00 – 13h00</strong></li>
+            <li><span>Lundi</span><strong>Fermé</strong></li>
+          </ul>
+          <p>12 rue du Four, 75000 Paris<br>01 23 45 67 89</p>
+          <a class="btn btn--ghost" href="contact.html">Nous écrire</a>
+        </div>
+        <img class="visit__img" src="images/Tradition.avif" alt="Baguette de tradition coupée, mie alvéolée" width="520" height="390" loading="lazy">
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="js/components.js" defer></script>
+</body>
+</html>
