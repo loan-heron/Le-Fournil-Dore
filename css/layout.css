@@ -1,0 +1,154 @@
+/* ==========================================================
+   Le Fournil Doré — en-tête (header) et pied de page (footer)
+   Le HTML est injecté par js/components.js
+   ========================================================== */
+
+/* ---------- En-tête ---------- */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(251, 244, 230, 0.96);
+  backdrop-filter: blur(6px);
+  border-bottom: 1px solid var(--color-cream-dark);
+}
+
+.site-header__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: var(--header-height);
+  gap: var(--space-3);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  text-decoration: none;
+  color: var(--color-brown);
+  font-family: var(--font-title);
+  font-size: 1.35rem;
+  font-weight: 700;
+}
+.brand__logo {
+  width: 40px;
+  height: 40px;
+}
+.brand span em {
+  color: var(--color-gold);
+  font-style: normal;
+}
+
+.nav__list {
+  display: flex;
+  gap: var(--space-3);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.nav__link {
+  color: var(--color-brown);
+  text-decoration: none;
+  font-weight: 700;
+  padding-block: 0.4rem;
+  border-bottom: 2px solid transparent;
+}
+.nav__link:hover,
+.nav__link[aria-current="page"] {
+  color: var(--color-gold-dark);
+  border-bottom-color: var(--color-gold);
+}
+
+/* Bouton menu (mobile) */
+.nav-toggle {
+  display: none;
+  background: none;
+  border: 0;
+  padding: var(--space-1);
+  cursor: pointer;
+  color: var(--color-brown);
+}
+.nav-toggle svg {
+  width: 28px;
+  height: 28px;
+}
+
+@media (max-width: 760px) {
+  .nav-toggle {
+    display: block;
+  }
+  .nav {
+    position: absolute;
+    top: var(--header-height);
+    left: 0;
+    right: 0;
+    background: var(--color-cream);
+    border-bottom: 1px solid var(--color-cream-dark);
+    box-shadow: var(--shadow);
+    display: none;
+  }
+  .nav.is-open {
+    display: block;
+  }
+  .nav__list {
+    flex-direction: column;
+    gap: 0;
+    padding: var(--space-1) var(--space-3) var(--space-2);
+  }
+  .nav__link {
+    display: block;
+    padding: var(--space-2) 0;
+    border-bottom: 1px solid var(--color-cream-dark);
+  }
+}
+
+/* ---------- Pied de page ---------- */
+.site-footer {
+  background: var(--color-brown);
+  color: var(--color-cream);
+  margin-top: var(--space-8);
+  padding-block: var(--space-6) var(--space-3);
+}
+.site-footer a {
+  color: var(--color-cream);
+}
+.site-footer a:hover {
+  color: var(--color-gold);
+}
+
+.footer__grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr;
+  gap: var(--space-4);
+}
+.footer__title {
+  font-family: var(--font-title);
+  font-size: 1.1rem;
+  color: var(--color-gold);
+  margin-bottom: var(--space-1);
+}
+.footer__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.footer__list li {
+  margin-bottom: 0.35rem;
+}
+.footer__bottom {
+  margin-top: var(--space-4);
+  padding-top: var(--space-2);
+  border-top: 1px solid rgba(251, 244, 230, 0.2);
+  font-size: 0.9rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: var(--space-1);
+}
+
+@media (max-width: 760px) {
+  .footer__grid {
+    grid-template-columns: 1fr;
+  }
+}
