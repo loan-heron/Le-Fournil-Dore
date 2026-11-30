@@ -1,0 +1,91 @@
+/* ==========================================================
+   Page « Nos produits » — 3 catégories : pains, viennoiseries, pâtisseries
+   ========================================================== */
+.category-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-2);
+  margin-top: var(--space-3);
+}
+
+.category-head {
+  text-align: center;
+  margin-bottom: var(--space-4);
+}
+.category-head h2::after {
+  content: "";
+  display: block;
+  width: 56px;
+  height: 3px;
+  background: var(--color-gold);
+  margin: var(--space-1) auto 0;
+  border-radius: 2px;
+}
+.category-head p {
+  color: var(--color-brown-soft);
+  margin: 0;
+}
+
+/* Les sections ancrées ne passent pas sous l'en-tête fixe */
+.section[id] {
+  scroll-margin-top: var(--header-height);
+}
+
+.product-grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: var(--space-3);
+}
+
+.product {
+  background: var(--color-white);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s;
+}
+.product:hover {
+  transform: translateY(-4px);
+}
+
+.product__img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  background: var(--color-cream-dark);
+}
+
+.product__body {
+  padding: var(--space-2) var(--space-3) var(--space-3);
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+.product__name {
+  margin-bottom: 0.25rem;
+}
+.product__desc {
+  color: var(--color-brown-soft);
+  font-size: 0.95rem;
+  flex: 1;
+}
+.product__price {
+  margin: 0;
+  font-family: var(--font-title);
+  font-weight: 700;
+  font-size: 1.2rem;
+  color: var(--color-crust);
+}
+
+.credits {
+  margin-top: var(--space-4);
+  font-size: 0.85rem;
+  color: var(--color-brown-soft);
+  text-align: center;
+}
