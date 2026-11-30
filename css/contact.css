@@ -1,0 +1,108 @@
+/* ==========================================================
+   Page « Contact » — formulaire + coordonnées
+   ========================================================== */
+.contact {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: var(--space-6);
+  align-items: start;
+}
+
+/* ---------- Formulaire ---------- */
+.field {
+  margin-bottom: var(--space-3);
+}
+.field label {
+  display: block;
+  font-weight: 700;
+  margin-bottom: 0.35rem;
+}
+.field input[type="text"],
+.field input[type="email"],
+.field select,
+.field textarea {
+  width: 100%;
+  font: inherit;
+  color: var(--color-brown);
+  background: var(--color-white);
+  border: 2px solid var(--color-cream-dark);
+  border-radius: 10px;
+  padding: 0.7rem 0.9rem;
+}
+.field textarea {
+  resize: vertical;
+}
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+  outline: none;
+  border-color: var(--color-gold);
+}
+.field--invalid input,
+.field--invalid textarea {
+  border-color: #b3261e;
+}
+
+.field--check {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  column-gap: var(--space-1);
+  align-items: start;
+}
+.field--check label {
+  font-weight: 400;
+  font-size: 0.95rem;
+  margin: 0;
+}
+.field--check input {
+  margin-top: 0.35rem;
+  width: 18px;
+  height: 18px;
+  accent-color: var(--color-gold);
+}
+.field--check .field__error {
+  grid-column: 1 / -1;
+}
+
+.field__error {
+  color: #b3261e;
+  font-size: 0.9rem;
+  margin: 0.3rem 0 0;
+  min-height: 0;
+}
+.field__error:empty {
+  display: none;
+}
+
+.form-status {
+  margin-top: var(--space-2);
+  font-weight: 700;
+}
+.form-status--ok {
+  color: #2e6b34;
+}
+
+/* ---------- Coordonnées ---------- */
+.info {
+  background: var(--color-white);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: var(--space-3) var(--space-4);
+}
+.info dt {
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-gold-dark);
+  margin-top: var(--space-2);
+}
+.info dd {
+  margin: 0.2rem 0 0;
+}
+
+@media (max-width: 860px) {
+  .contact {
+    grid-template-columns: 1fr;
+  }
+}
