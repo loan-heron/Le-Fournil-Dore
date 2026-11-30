@@ -1,0 +1,33 @@
+/* ==========================================================
+   Le Fournil Doré — variables de design (couleurs, polices, espacements)
+   À utiliser partout avec var(--nom). Ne pas écrire de couleur en dur.
+   ========================================================== */
+:root {
+  /* Couleurs */
+  --color-cream: #fbf4e6;       /* fond principal */
+  --color-cream-dark: #f2e6cc;  /* fond des sections alternées */
+  --color-brown: #3b2416;       /* texte et titres */
+  --color-brown-soft: #6b4a35;  /* texte secondaire */
+  --color-gold: #c98a1b;        /* accent (boutons, liens, traits) */
+  --color-gold-dark: #a06c10;   /* accent au survol */
+  --color-crust: #8a4b1f;       /* accent secondaire */
+  --color-white: #ffffff;
+
+  /* Polices */
+  --font-title: "Playfair Display", Georgia, serif;
+  --font-body: "Lato", "Helvetica Neue", Arial, sans-serif;
+
+  /* Espacements (échelle de 8px) */
+  --space-1: 0.5rem;
+  --space-2: 1rem;
+  --space-3: 1.5rem;
+  --space-4: 2rem;
+  --space-6: 3rem;
+  --space-8: 4rem;
+
+  /* Divers */
+  --radius: 14px;
+  --shadow: 0 8px 24px rgba(59, 36, 22, 0.12);
+  --container: 1120px;
+  --header-height: 76px;
+}

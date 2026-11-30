@@ -1,0 +1,141 @@
+/* ==========================================================
+   Le Fournil Doré — styles de base partagés par toutes les pages
+   (reset, typographie, conteneur, boutons)
+   ========================================================== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--color-cream);
+  color: var(--color-brown);
+  font-family: var(--font-body);
+  font-size: 1.0625rem;
+  line-height: 1.65;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-title);
+  line-height: 1.2;
+  margin: 0 0 var(--space-2);
+}
+
+h1 { font-size: clamp(2.2rem, 5vw, 3.4rem); }
+h2 { font-size: clamp(1.6rem, 3.2vw, 2.2rem); }
+h3 { font-size: 1.25rem; }
+
+p { margin: 0 0 var(--space-2); }
+
+a {
+  color: var(--color-gold-dark);
+}
+
+a:hover {
+  color: var(--color-crust);
+}
+
+/* Lien d'évitement pour l'accessibilité clavier */
+.skip-link {
+  position: absolute;
+  left: -999px;
+  top: 0;
+  background: var(--color-brown);
+  color: var(--color-cream);
+  padding: var(--space-1) var(--space-2);
+  z-index: 200;
+}
+.skip-link:focus {
+  left: var(--space-1);
+  top: var(--space-1);
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-gold);
+  outline-offset: 3px;
+}
+
+/* Conteneur centré */
+.container {
+  width: min(100% - 2 * var(--space-3), var(--container));
+  margin-inline: auto;
+}
+
+/* Section de page */
+.section {
+  padding-block: var(--space-8);
+}
+.section--alt {
+  background: var(--color-cream-dark);
+}
+
+/* Petit surtitre doré au-dessus d'un titre */
+.eyebrow {
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--color-gold-dark);
+  margin-bottom: var(--space-1);
+}
+
+/* En-tête de page (titre + intro) */
+.page-hero {
+  text-align: center;
+  padding-block: var(--space-8) var(--space-4);
+}
+.page-hero p {
+  max-width: 60ch;
+  margin-inline: auto;
+  color: var(--color-brown-soft);
+}
+
+/* Boutons */
+.btn {
+  display: inline-block;
+  background: var(--color-gold);
+  color: var(--color-white);
+  font-weight: 700;
+  text-decoration: none;
+  padding: 0.75rem 1.6rem;
+  border-radius: 999px;
+  border: 2px solid var(--color-gold);
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+.btn:hover {
+  background: var(--color-gold-dark);
+  border-color: var(--color-gold-dark);
+  color: var(--color-white);
+}
+.btn--ghost {
+  background: transparent;
+  color: var(--color-gold-dark);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { transition: none !important; }
+}

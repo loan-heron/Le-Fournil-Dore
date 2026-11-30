@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nos produits — Le Fournil Doré</title>
+  <meta name="description" content="Pains, viennoiseries et pâtisseries artisanales du Fournil Doré : découvrez toute notre carte.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/produits.css">
+</head>
+<body data-page="produits">
+  <div id="site-header"></div>
+
+  <main id="contenu">
+    <section class="page-hero container">
+      <span class="eyebrow">Notre carte</span>
+      <h1>Nos produits</h1>
+      <p>Tout est fabriqué sur place, chaque jour. Choisissez votre rayon.</p>
+      <nav class="category-nav" aria-label="Catégories de produits">
+        <a class="btn btn--ghost" href="#pains">Pains</a>
+        <a class="btn btn--ghost" href="#viennoiseries">Viennoiseries</a>
+        <a class="btn btn--ghost" href="#patisseries">Pâtisseries</a>
+      </nav>
+    </section>
+
+    <section class="section" id="pains" aria-labelledby="titre-pains">
+      <div class="container">
+        <header class="category-head">
+          <h2 id="titre-pains">Pains</h2>
+          <p>Pétris et façonnés chaque nuit, cuits au four à pierre.</p>
+        </header>
+        <ul class="product-grid">
+        <li class="product">
+          <img class="product__img" src="images/Baguette.avif" alt="Baguette" width="400" height="300" loading="lazy">
+          <div class="product__body">
+            <h3 class="product__name">Baguette</h3>
+            <p class="product__desc">La classique croustillante, mie alvéolée.</p>
+            <p class="product__price">1,10 €</p>
+          </div>
+        </li>
+        <li class="product">
+          <img class="product__img" src="images/Tradition.avif" alt="Tradition" width="400" height="300" loading="lazy">
+          <div class="product__body">
+            <h3 class="product__name">Tradition</h3>
+            <p class="product__desc">Farine label rouge, longue fermentation.</p>
+            <p class="product__price">1,40 €</p>
+          </div>
+        </li>
+        <li class="product">
+          <img class="product__img" src="images/Pain%20complet.avif" alt="Pain complet" width="400" height="300" loading="lazy">
+          <div class="product__body">
+            <h3 class="product__name">Pain complet</h3>
+            <p class="product__desc">Farine complète bio, riche en fibres.</p>
+            <p class="product__price">3,80 €</p>
+          </div>
+        </li>
+        <li class="product">
+          <img class="product__img" src="images/Pain%20brioch%C3%A9.jpg" alt="Pain brioché" width="400" height="300" loading="lazy">
+          <div class="product__body">
+            <h3 class="product__name">Pain brioché</h3>
+            <p class="product__desc">Mie moelleuse et beurrée, parfaite au petit-déjeuner.</p>
+            <p class="product__price">3,20 €</p>
+          </div>
+        </li>
+        <li class="product">
+          <img class="product__img" src="images/Pain%20aux%20noix.jpg" alt="Pain aux noix" width="400" height="300" loading="lazy">
+          <div class="product__body">
+            <h3 class="product__name">Pain aux noix</h3>
+            <p class="product__desc">Levain de seigle et noix croquantes.</p>
+            <p class="product__price">4,20 €</p>
+          </div>
+        </li>
+        <li class="product">
+          <img class="product__img" src="images/Pain%20au%20levain.jpg" alt="Pain au levain" width="400" height="300" loading="lazy">
+          <div class="product__body">
+            <h3 class="product__name">Pain au levain</h3>
+            <p class="product__desc">Croûte épaisse, mie acidulée, se conserve des jours.</p>
+            <p class="product__price">4,50 €</p>
+          </div>
+        </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="viennoiseries" aria-labelledby="titre-viennoiseries">
+      <div class="container">
+        <header class="category-head">
+          <h2 id="titre-viennoiseries">Viennoiseries</h2>
+          <p>Pur beurre, feuilletées à la main chaque matin.</p>
+        </header>
+        <ul class="product-grid">
+        <li class="product">
+          <img class="product__img" src="images/Croissant.jpg" alt="Croissant" width="400" height="300" loading="lazy">
+          <div class="product__body">
+            <h3 class="product__name">Croissant</h3>
+            <p class="product__desc">Pur beurre, doré et feuilleté.</p>
+            <p class="product__price">1,25 €</p>
+          </div>
+        </li>
+        <li class="product">
+          <img class="product__img" src="images/Pain%20au%20chocolat.jpg" alt="Pain au chocolat" width="400" height="300" loading="lazy">
+          <div class="product__body">
+            <h3 class="product__name">Pain au chocolat</h3>
+            <p class="product__desc">Deux barres de chocolat noir.</p>
+            <p class="product__price">1,40 €</p>
+          </div>
+        </li>
+        <li class="product">
+          <img class="product__img" src="images/Pain%20aux%20raisins.jpg" alt="Pain aux raisins" width="400" height="300" loading="lazy">
+          <div class="product__body">
+            <h3 class="product__name">Pain aux raisins</h3>
+            <p class="product__desc">Crème pâtissière et raisins macérés.</p>
+            <p class="product__price">1,60 €</p>
+          </div>
+        </li>
+        <li class="product">
+          <img class="product__img" src="images/Chausson%20aux%20pommes.jpg" alt="Chausson aux pommes" width="400" height="300" loading="lazy">
+          <div class="product__body">
+            <h3 class="product__name">Chausson aux pommes</h3>
+            <p class="product__desc">Compote de pommes maison.</p>
+            <p class="product__price">1,60 €</p>
+          </div>
+        </li>
+        <li class="product">
+          <img class="product__img" src="images/Danoise.jpg" alt="Danoise" width="400" height="300" loading="lazy">
+          <div class="product__body">
+            <h3 class="product__name">Danoise</h3>
+            <p class="product__desc">Pâte feuilletée levée et fruits de saison.</p>
+            <p class="product__price">1,70 €</p>
+          </div>
+        </li>
+        <li class="product">
+          <img class="product__img" src="images/Torsade.jpg" alt="Torsade" width="400" height="300" loading="lazy">
+          <div class="product__body">
+            <h3 class="product__name">Torsade</h3>
+            <p class="product__desc">Torsadée aux raisins, glaçage fondant.</p>
+            <p class="product__price">1,70 €</p>
+          </div>
+        </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="patisseries" aria-labelledby="titre-patisseries">
+      <div class="container">
+        <header class="category-head">
+          <h2 id="titre-patisseries">Pâtisseries</h2>
+          <p>Des gâteaux fins, préparés le jour même.</p>
+        </header>
+        <ul class="product-grid">
+        <li class="product">
+          <img class="product__img" src="images/Eclair.jpg" alt="Éclair" width="400" height="300" loading="lazy">
+          <div class="product__body">
+            <h3 class="product__name">Éclair</h3>
+            <p class="product__desc">Crème pâtissière au chocolat, glaçage brillant.</p>
+            <p class="product__price">3,20 €</p>
+          </div>
+        </li>
+        <li class="product">
+          <img class="product__img" src="images/Paris-Brest.jpg" alt="Paris-Brest" width="400" height="300" loading="lazy">
+          <div class="product__body">
+            <h3 class="product__name">Paris-Brest</h3>
+            <p class="product__desc">Pâte à choux et crème mousseline pralinée.</p>
+            <p class="product__price">4,20 €</p>
+          </div>
+        </li>
+        <li class="product">
+          <img class="product__img" src="images/Mille-feuille.jpg" alt="Mille-feuille" width="400" height="300" loading="lazy">
+          <div class="product__body">
+            <h3 class="product__name">Mille-feuille</h3>
+            <p class="product__desc">Feuilletage caramélisé et crème vanille.</p>
+            <p class="product__price">4,00 €</p>
+          </div>
+        </li>
+        <li class="product">
+          <img class="product__img" src="images/Tarte%20au%20citron.jpg" alt="Tarte au citron" width="400" height="300" loading="lazy">
+          <div class="product__body">
+            <h3 class="product__name">Tarte au citron</h3>
+            <p class="product__desc">Citron frais, meringue dorée au chalumeau.</p>
+            <p class="product__price">3,90 €</p>
+          </div>
+        </li>
+        <li class="product">
+          <img class="product__img" src="images/Fraisier.jpg" alt="Fraisier" width="400" height="300" loading="lazy">
+          <div class="product__body">
+            <h3 class="product__name">Fraisier</h3>
+            <p class="product__desc">Génoise, crème mousseline et fraises.</p>
+            <p class="product__price">4,50 €</p>
+          </div>
+        </li>
+        <li class="product">
+          <img class="product__img" src="images/Financier.jpg" alt="Financier" width="400" height="300" loading="lazy">
+          <div class="product__body">
+            <h3 class="product__name">Financier</h3>
+            <p class="product__desc">Amandes et beurre noisette.</p>
+            <p class="product__price">1,90 €</p>
+          </div>
+        </li>
+        </ul>
+      </div>
+    </section>
+    <p class="container credits">Prix indicatifs. Photos issues de Wikimedia Commons : auteurs et licences dans <a href="images/CREDITS.txt">images/CREDITS.txt</a>.</p>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="js/components.js" defer></script>
+</body>
+</html>
