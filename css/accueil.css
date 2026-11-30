@@ -1,0 +1,142 @@
+/* ==========================================================
+   Page « Accueil »
+   ========================================================== */
+
+/* ---------- Bandeau principal ---------- */
+.hero {
+  padding-block: var(--space-8);
+  background:
+    radial-gradient(circle at 85% 20%, rgba(201, 138, 27, 0.18), transparent 45%),
+    var(--color-cream);
+}
+.hero__inner {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  align-items: center;
+  gap: var(--space-6);
+}
+.hero__text p {
+  font-size: 1.15rem;
+  color: var(--color-brown-soft);
+  max-width: 48ch;
+}
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-top: var(--space-3);
+}
+.hero__img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+/* ---------- Titres de section ---------- */
+.section__head {
+  text-align: center;
+  margin-bottom: var(--space-4);
+}
+
+/* ---------- Les 3 rayons ---------- */
+.tiles {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-3);
+}
+.tile {
+  display: block;
+  background: var(--color-white);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  text-decoration: none;
+  color: var(--color-brown);
+  transition: transform 0.2s;
+}
+.tile:hover {
+  transform: translateY(-4px);
+  color: var(--color-brown);
+}
+.tile img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+.tile__body {
+  display: block;
+  padding: var(--space-2) var(--space-3) var(--space-3);
+}
+.tile__title {
+  display: block;
+  font-family: var(--font-title);
+  font-size: 1.3rem;
+  font-weight: 700;
+}
+.tile__text {
+  display: block;
+  color: var(--color-brown-soft);
+  font-size: 0.95rem;
+}
+
+/* ---------- Engagements ---------- */
+.values {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-4);
+  text-align: center;
+}
+.values h3 {
+  color: var(--color-crust);
+}
+.values p {
+  color: var(--color-brown-soft);
+  margin: 0;
+}
+
+/* ---------- Infos pratiques ---------- */
+.visit {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: var(--space-6);
+}
+.visit__hours {
+  list-style: none;
+  margin: 0 0 var(--space-3);
+  padding: 0;
+}
+.visit__hours li {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-2);
+  padding: 0.6rem 0;
+  border-bottom: 1px solid var(--color-cream-dark);
+}
+.visit__img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+/* ---------- Mobile ---------- */
+@media (max-width: 860px) {
+  .hero__inner,
+  .visit {
+    grid-template-columns: 1fr;
+  }
+  .tiles,
+  .values {
+    grid-template-columns: 1fr;
+  }
+}
