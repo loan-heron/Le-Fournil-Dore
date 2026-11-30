@@ -32,8 +32,10 @@
   font-weight: 700;
 }
 .brand__logo {
-  width: 40px;
-  height: 40px;
+  width: 50px;
+  height: auto;
+  /* le fond crème du logo se fond dans celui du header */
+  mix-blend-mode: multiply;
 }
 .brand span em {
   color: var(--color-gold);
